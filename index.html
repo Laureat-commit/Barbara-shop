@@ -1,25 +1,73 @@
-
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mon Site</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Comité de Presse - Accueil</title>
   <style>
-    body {
-      font-family: Arial, sans-serif;
-      padding: 20px;
-      background-color: #f4f4f4;
-    }
-    textarea {
-      width: 100%;
-      height: 200px;
-      font-size: 16px;
-    }
+    body { font-family: Arial, sans-serif; margin:0; padding:0; background:#f4f4f4; }
+    header { background:#222; color:#fff; padding:20px; text-align:center; }
+    nav a { color:#fff; margin: 0 15px; text-decoration:none; font-weight:bold; }
+    main { max-width: 900px; margin: 20px auto; padding: 0 15px; }
+    article { background:#fff; padding: 15px; margin-bottom: 15px; border-radius: 5px; }
+    footer { text-align:center; padding:15px; background:#222; color:#fff; margin-top: 20px; }
+    h1, h2 { color:#333; }
   </style>
 </head>
 <body>
-  <h1>Rédige ton texte ici</h1>
-  <textarea placeholder="Commence à écrire..."></textarea>
+
+<header>
+  <h1>Comité de Presse</h1>
+  <nav>
+    <a href="#">Accueil</a>
+    <a href="#articles">Articles</a>
+    <a href="#about">À propos</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section id="accueil">
+    <h2>Bienvenue sur notre site</h2>
+    <p>Retrouvez ici les dernières actualités et communiqués du comité de presse.</p>
+  </section>
+
+  <section id="articles">
+    <h2>Articles récents</h2>
+    <article>
+      <h3>Titre de l'article 1</h3>
+      <p>Résumé ou introduction de l'article 1...</p>
+      <a href="#">Lire la suite</a>
+    </article>
+    <article>
+      <h3>Titre de l'article 2</h3>
+      <p>Résumé ou introduction de l'article 2...</p>
+      <a href="#">Lire la suite</a>
+    </article>
+  </section>
+
+  <section id="about">
+    <h2>À propos du comité</h2>
+    <p>Notre comité de presse est dédié à fournir des informations fiables et transparentes...</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contactez-nous</h2>
+    <form>
+      <label>Nom :</label><br />
+      <input type="text" name="name" required /><br />
+      <label>Email :</label><br />
+      <input type="email" name="email" required /><br />
+      <label>Message :</label><br />
+      <textarea name="message" rows="4" required></textarea><br />
+      <button type="submit">Envoyer</button>
+    </form>
+  </section>
+</main>
+
+<footer>
+  &copy; 2025 Comité de Presse
+</footer>
+
 </body>
 </html>
