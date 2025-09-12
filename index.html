@@ -3,73 +3,23 @@
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
-  <title>Rédacteur de Texte</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mon Site</title>
   <style>
     body {
       font-family: Arial, sans-serif;
-      background: #f0f0f0;
-      text-align: center;
-      padding: 50px;
+      padding: 20px;
+      background-color: #f4f4f4;
     }
     textarea {
-      width: 80%;
-      height: 300px;
+      width: 100%;
+      height: 200px;
       font-size: 16px;
-      padding: 10px;
-      border-radius: 10px;
-      border: 1px solid #ccc;
-      resize: none;
-    }
-    .buttons {
-      margin-top: 20px;
-    }
-    button {
-      padding: 10px 20px;
-      font-size: 16px;
-      border: none;
-      border-radius: 5px;
-      cursor: pointer;
-      background: #007bff;
-      color: white;
-      margin: 5px;
-    }
-    #wordCount {
-      margin-top: 10px;
-      font-weight: bold;
     }
   </style>
 </head>
 <body>
-
-  <h1>Rédige ton texte</h1>
-  <textarea id="textInput" oninput="countWords()"></textarea>
-  <div class="buttons">
-    <button onclick="copyText()">Copier</button>
-    <button onclick="clearText()">Effacer</button>
-  </div>
-  <div id="wordCount">Mots : 0</div>
-
-  <script>
-    function countWords() {
-      const text = document.getElementById("textInput").value.trim();
-      const words = text === "" ? 0 : text.split(/\s+/).length;
-      document.getElementById("wordCount").innerText = "Mots : " + words;
-    }
-
-    function copyText() {
-      const textArea = document.getElementById("textInput");
-      textArea.select();
-      document.execCommand("copy");
-      alert("Texte copié !");
-    }
-
-    function clearText() {
-      document.getElementById("textInput").value = "";
-      countWords();
-    }
-  </script>
-
+  <h1>Rédige ton texte ici</h1>
+  <textarea placeholder="Commence à écrire..."></textarea>
 </body>
 </html>
-
-
